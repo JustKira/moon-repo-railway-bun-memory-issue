@@ -1,0 +1,31 @@
+# Dependencies
+node_modules
+.bun
+.moon/cache
+
+# Build outputs
+dist
+.build
+.svelte-kit
+.out
+
+# Development files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Runtime data
+*.pid
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db

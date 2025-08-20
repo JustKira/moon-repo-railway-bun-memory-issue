@@ -1,0 +1,19 @@
+id: "backend"
+
+platform: "bun"
+language: "typescript"
+stack: "backend"
+type: "application"
+
+toolchain:
+  default: "bun"
+
+project:
+  name: "Backend"
+  description: "Uni-fied API & Auth Services"
+
+tasks:
+  build:
+    command: "bun build --compile --minify --sourcemap --bytecode ./src --outfile server"
+  start:
+    command: "./server"

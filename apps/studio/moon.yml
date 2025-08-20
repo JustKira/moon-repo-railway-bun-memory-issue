@@ -1,0 +1,16 @@
+id: 'studio'
+
+platform: 'node'
+language: 'typescript'
+stack: 'frontend'
+type: 'application'
+
+project:
+  name: studio
+  description: 'Main Admin Studio'
+
+tasks:
+  build:
+    command: 'pnpm run build'
+  start:
+    command: 'node ./build/index.js'
